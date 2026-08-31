@@ -1,0 +1,433 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, sans-serif;
+  color: #111;
+  background-color: #f7faf8;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 8%;
+  background-color: #176b3a;
+  color: white;
+}
+nav ul {
+  display: flex;
+  gap: 25px;
+  list-style: none;
+}
+
+nav a {
+  display: inline-block;
+
+  color: white;
+  text-decoration: none;
+  font-weight: bold;
+
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #ffd700;
+  transform: translateY(-2px);
+}
+
+.hero {
+  height: 550px;
+
+  background-image: url("desa.jpg");
+  background-size: cover;
+  background-position: center;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  text-align: center;
+  color: white;
+
+  position: relative;
+}
+
+.hero-text {
+  max-width: 700px;
+  padding: 20px;
+  position: relative;
+  z-index: 2;
+}
+
+.hero h1 {
+  font-size: 45px;
+  margin-bottom: 20px;
+  position: relative;
+  z-index: 1;
+}
+
+.hero p {
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+
+  top: 0;
+  left: 0;
+
+  width: 100%;
+  height: 100%;
+
+  background-color: rgba(0, 0, 0, 0, 4);
+
+  pointer-events: none;
+}
+
+#profil {
+  padding: 70px 8%;
+  text-align: center;
+  background-color: #e5f2eb;
+}
+
+.data-desa {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+
+  margin-top: 40px;
+}
+
+.data-desa > div {
+  padding: 25px;
+  background-color: #ffffff;
+
+  border-radius: 10px;
+
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+.data-desa h3 {
+  margin-bottom: 10px;
+  color: #176b3a;
+}
+
+.data-desa p {
+  font-size: 18px;
+  font-weight: bold;
+  color: black;
+}
+
+#dusun {
+  padding: 70px 8%;
+  text-align: center;
+  background-color: #dceee5;
+  border-top: 1px solid #e5f2eb;
+}
+
+#wisata {
+  padding: 70px 8%;
+  text-align: center;
+  background-color: #e5f2eb;
+}
+
+#wisata h2 {
+  margin-bottom: 20px;
+}
+
+#budaya {
+  padding: 70px 8%;
+  text-align: center;
+  background-color: #e5f2eb;
+}
+
+#budaya h2 {
+  margin-bottom: 20px;
+}
+
+#kontak {
+  padding: 70px 8%;
+  text-align: center;
+  background-color: #e5f2eb;
+}
+
+#kontak h2 {
+  margin-bottom: 30px;
+}
+
+.kontak {
+  max-width: 700px;
+  margin: auto;
+  padding: 30px;
+
+  background-color: #f5f5f5;
+
+  border-radius: 12px;
+
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.kontak p {
+  margin-bottom: 15px;
+  font-size: 16px;
+}
+
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  margin-top: 40px;
+}
+
+.card {
+  background-color: #ffffff;
+  padding: 25px;
+  border-radius: 12px;
+
+  border: 1px solid #d8e9de;
+
+  box-shadow: 0 5px 15px rgba(30, 80, 60, 0.1);
+
+  text-align: left;
+}
+
+.card h3 {
+  margin-bottom: 12px;
+  color: #176b3a;
+}
+
+.card a {
+  display: inline-block;
+
+  margin-top: 20px;
+
+  padding: 10px 18px;
+
+  background-color: #176b3a;
+
+  color: white;
+
+  text-decoration: none;
+
+  border-radius: 6px;
+}
+
+.card a:hover {
+  background-color: #0f4d2a;
+}
+
+footer {
+  padding: 25px;
+
+  background-color: #176b3a;
+
+  color: white;
+
+  text-align: center;
+}
+
+footer p {
+  font-size: 14px;
+}
+
+.card {
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+.card a {
+  transition: 0.3s;
+}
+
+.card a:hover {
+  transform: scale(1.05);
+}
+
+nav a {
+  transition: 0.3s;
+}
+
+nav a:hover {
+  transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+  nav {
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  nav ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+  }
+  .hero {
+    height: 450px;
+  }
+
+  .hero h1 {
+    font-size: 32px;
+  }
+  .card-container {
+    grid-template-columns: 1fr;
+  }
+  .data-desa {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.detail-dusun {
+  padding: 70px 8%;
+  text-align: center;
+}
+
+.detail-dusun img {
+  width: 70%;
+  max-width: 800px;
+
+  margin-top: 30px;
+
+  border-radius: 15px;
+
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.15);
+}
+
+.data-dusun {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+
+  max-width: 700px;
+  margin: 40px auto 0;
+}
+
+.data-dusun > div {
+  padding: 25px;
+
+  background-color: #f5f5f5;
+
+  border-radius: 12px;
+
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.data-dusun h3 {
+  margin-bottom: 10px;
+  color: #176b3a;
+}
+
+.btn-kembali {
+  display: inline-block;
+
+  margin-top: 30px;
+  padding: 12px 20px;
+
+  background-color: #176b3a;
+  color: white;
+
+  text-decoration: none;
+  border-radius: 6px;
+
+  transition: 0.3s;
+}
+
+.btn-kembali:hover {
+  background-color: #0f4d2a;
+  transform: translateY(-2px);
+}
+.detail-dusun h1 {
+  font-size: 40px;
+  color: #176b3a;
+  margin-bottom: 15px;
+}
+
+.detail-dusun > p {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+.card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.info-dusun {
+  max-width: 800px;
+  margin: 30px auto;
+  text-align: center;
+  line-height: 1.7;
+}
+.pemerintah {
+  padding: 70px 8%;
+  text-align: center !important;
+  background-color: #e5f2eb;
+}
+.pemerintah h2,
+.pemerintah h3,
+.pemerintah p {
+  text-align: center !important;
+}
+
+.pemerintah img {
+  display: block;
+  width: 150px;
+  height: auto;
+  border-radius: 10px;
+  margin: 0 auto 15px;
+  border-radius: 10px;
+}
+.pemerintah h3 {
+  margin-top: 10px;
+  margin-bottom: 13px;
+}
+.pemerintah p {
+  margin-bottom: 15px;
+}
+.visi-misi {
+  width: 90%;
+  max-width: 800px;
+  margin: 60px auto;
+  box-sizing: border-box;
+  text-align: center;
+  background-color: #e5f2eb;
+}
+
+.visi-misi h2 {
+  margin-bottom: 25px;
+  font-size: 28px;
+}
+
+.visi-misi h3 {
+  margin: 20px 0 10px;
+}
+.visi-misi p,
+.visi-misi li {
+  white-space: normal;
+  overflow-wrap: break-word;
+  line-height: 1.6;
+}
+.visi-misi ol {
+  text-align: left;
+  line-height: 1.7;
+  max-width: 750px;
+  margin: 0 auto;
+}
+.visi-misi p {
+  line-height: 1.7;
+  margin-bottom: 20px;
+}
